@@ -76,83 +76,11 @@ function App() {
   const teamMembers = [
     {
       id: 1,
-      name: "Sarah Johnson",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-4-fDK4CUUT2e9pfWWwu0kPLOmWq2lDFl.png",
+      name: "Nancy",
+      image: "https://res.cloudinary.com/damvrxl9f/image/upload/v1756290057/dd4d0e34-8d14-419c-8d6b-e91f4475a5d3_cq4dge.jpg",
       expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Channel Manager Assistance"],
+      services: ["Your Trusted Airbnb Virtual Assistant With 7+ years of customer service experience, I help Airbnb hosts save time and deliver 5-star guest experiences. From managing reservations and guest communication to handling check-ins, calendars, and problem-solving, I make hosting stress-free and professional.My focus is on creating smooth stays, happy guests, and repeat bookings—so you can grow your rental business without overwhelm."],
       bgColor: "bg-green-100",
-    },
-    {
-      id: 2,
-      name: "Michael Chen",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-4-fDK4CUUT2e9pfWWwu0kPLOmWq2lDFl.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Channel Manager Assistance"],
-      bgColor: "bg-blue-100",
-    },
-    {
-      id: 3,
-      name: "Emily Rodriguez",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-3-lO1HBBPuqKp4UiqV0IEJLv22ffyVnH.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Platform Management"],
-      bgColor: "bg-yellow-100",
-    },
-    {
-      id: 4,
-      name: "David Thompson",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-2-wVWvureDemyvUcyN8fQyjwHgDDDPfe.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Channel Manager Assistance", "Platform Management"],
-      bgColor: "bg-purple-100",
-    },
-    {
-      id: 5,
-      name: "Lisa Wang",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-1-ZjDkq7M6Z5OM7NvnJn2EDvbTdFvLof.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Platform Management"],
-      bgColor: "bg-pink-100",
-    },
-    {
-      id: 6,
-      name: "Sarah Johnson",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-4-fDK4CUUT2e9pfWWwu0kPLOmWq2lDFl.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Channel Manager Assistance"],
-      bgColor: "bg-green-100",
-    },
-    {
-      id: 7,
-      name: "Michael Chen",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-4-fDK4CUUT2e9pfWWwu0kPLOmWq2lDFl.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Channel Manager Assistance"],
-      bgColor: "bg-blue-100",
-    },
-    {
-      id: 8,
-      name: "Emily Rodriguez",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-3-lO1HBBPuqKp4UiqV0IEJLv22ffyVnH.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Platform Management"],
-      bgColor: "bg-yellow-100",
-    },
-    {
-      id: 9,
-      name: "David Thompson",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-2-wVWvureDemyvUcyN8fQyjwHgDDDPfe.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Channel Manager Assistance", "Platform Management"],
-      bgColor: "bg-purple-100",
-    },
-    {
-      id: 10,
-      name: "Lisa Wang",
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/attachments/gen-images/public/team-member-1-ZjDkq7M6Z5OM7NvnJn2EDvbTdFvLof.png",
-      expertise: "EXPERT IN GUEST COMMUNICATION",
-      services: ["Phone Call Assistance", "Platform Management"],
-      bgColor: "bg-pink-100",
     },
   ]
 
@@ -269,7 +197,7 @@ function App() {
               <div className="flex items-center">
                 <div className="flex-shrink-0 flex items-center">
                   <div className="w-8 h-8 bg-red-500 rounded-md flex items-center justify-center mr-2">
-                    <span className="text-white font-bold text-sm">G</span>
+                    <img  src="https://res.cloudinary.com/damvrxl9f/image/upload/v1756303855/e36b9d0a-773c-41a8-a71c-07a538228373_tcetac.jpg" alt="" />
                   </div>
                   <span className="text-xl font-bold text-gray-900">Guestly</span>
                 </div>
